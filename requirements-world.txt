@@ -1,0 +1,4 @@
+# Optional dependencies for YOLOWorld open-vocabulary detection.
+ftfy
+regex
+git+https://github.com/ultralytics/CLIP.git
